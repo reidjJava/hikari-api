@@ -22,7 +22,7 @@ object PluginHelperAPI {
     fun warn(string: String) = info(InfoLevel.WARN, string)
 
     @JvmStatic
-    fun events(listeners: Array<Listener>) {
+    fun events(vararg listeners: Listener) {
         listeners.forEach { Bukkit.getPluginManager().registerEvents(it, plugin) }
     }
 }

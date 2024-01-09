@@ -4,5 +4,5 @@ import org.bukkit.entity.Player
 
 interface CommandExecutor {
 
-    fun execute(player: Player, args: Array<out String>): String
+    fun execute(player: Player, vararg args: String): String
 }
