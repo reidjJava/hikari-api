@@ -9,14 +9,19 @@ lateinit var plugin: Plugin
 
 object PluginHelperAPI {
 
+    @JvmStatic
     fun info(infoLevel: InfoLevel, string: String) = infoLevel.color + "i " + "§r" + string
 
+    @JvmStatic
     fun fine(string: String) = info(InfoLevel.FINE, string)
 
+    @JvmStatic
     fun error(string: String) = info(InfoLevel.ERROR, string)
 
+    @JvmStatic
     fun warn(string: String) = info(InfoLevel.WARN, string)
 
+    @JvmStatic
     fun events(listeners: Array<Listener>) {
         listeners.forEach { Bukkit.getPluginManager().registerEvents(it, plugin) }
     }
