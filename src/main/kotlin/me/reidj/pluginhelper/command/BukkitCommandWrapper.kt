@@ -16,7 +16,9 @@ class BukkitCommandWrapper(
 ) {
 
     override fun execute(commandSender: CommandSender, s: String, vararg strings: String): Boolean {
-        (if (commandSender is Player) commandSender else null)?.let { commandExecutor.execute(it, *strings) }
+        val message = (if (commandSender is Player) commandSender else null)?.let { commandExecutor.execute(it, *strings) }
+        if (message != null)
+                commandSender.sendMessage(message)
         return true
     }
 }
