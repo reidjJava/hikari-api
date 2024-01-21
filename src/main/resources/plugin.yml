@@ -1,4 +1,4 @@
-main: me.reidj.pluginhelper.PluginHelperAPI
+main: me.reidj.hikari.HikariAPI
 author: Reidj
-name: RPGPluginHelperAPI
+name: HikariAPI
 version: 1.0.0

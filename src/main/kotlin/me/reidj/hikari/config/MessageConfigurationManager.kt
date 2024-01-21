@@ -1,6 +1,6 @@
-package me.reidj.pluginhelper.config
+package me.reidj.hikari.config
 
-import me.reidj.pluginhelper.plugin
+import me.reidj.hikari.plugin
 import org.bukkit.configuration.ConfigurationSection
 import org.bukkit.entity.Player
 

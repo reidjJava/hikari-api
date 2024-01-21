@@ -1,4 +1,4 @@
-package me.reidj.pluginhelper.potioneffect
+package me.reidj.hikari.potioneffect
 
 import org.bukkit.entity.Player
 import org.bukkit.potion.PotionEffectType

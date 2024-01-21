@@ -1,4 +1,4 @@
-package me.reidj.pluginhelper.formatting
+package me.reidj.hikari.formatting
 
 enum class InfoLevel(val color: String) {
     FINE("§a"),

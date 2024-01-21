@@ -1,6 +1,6 @@
-package me.reidj.pluginhelper
+package me.reidj.hikari
 
-import me.reidj.pluginhelper.formatting.InfoLevel
+import me.reidj.hikari.formatting.InfoLevel
 import noppes.npcs.EntityNPCInterface
 import org.bukkit.Bukkit
 import org.bukkit.craftbukkit.v1_6_R3.entity.CraftLivingEntity
@@ -12,7 +12,7 @@ import org.bukkit.plugin.java.JavaPlugin
 
 lateinit var plugin: Plugin
 
-class PluginHelperAPI : JavaPlugin() {
+class HikariAPI : JavaPlugin() {
 
     companion object {
         @JvmStatic
@@ -41,6 +41,15 @@ class PluginHelperAPI : JavaPlugin() {
             }
             return null
         }
+
+        @JvmStatic
+        fun configInt(path: String) = plugin.config.getInt(path)
+
+        @JvmStatic
+        fun configLong(path: String) = plugin.config.getLong(path)
+
+        @JvmStatic
+        fun configDouble(path: String) = plugin.config.getDouble(path)
     }
 
     override fun onEnable() {

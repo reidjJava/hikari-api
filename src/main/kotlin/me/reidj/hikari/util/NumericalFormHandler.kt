@@ -1,4 +1,4 @@
-package me.reidj.pluginhelper.util
+package me.reidj.hikari.util
 
 object NumericalFormHandler {
     @JvmStatic

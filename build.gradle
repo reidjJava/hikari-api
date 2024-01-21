@@ -18,7 +18,7 @@ dependencies {
 
 afterEvaluate {
     jar {
-        archiveBaseName.set 'RPGPluginHelperAPI'
+        archiveBaseName.set 'HikariAPI'
         from configurations.runtimeClasspath.collect { it.directory ? it : zipTree(it) }
         duplicatesStrategy DuplicatesStrategy.EXCLUDE
     }

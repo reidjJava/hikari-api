@@ -1,6 +1,6 @@
-package me.reidj.pluginhelper.scheduler
+package me.reidj.hikari.scheduler
 
-import me.reidj.pluginhelper.plugin
+import me.reidj.hikari.plugin
 import org.bukkit.Bukkit
 
 object TaskScheduler {

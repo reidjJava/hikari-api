@@ -1,4 +1,4 @@
-package me.reidj.pluginhelper.command
+package me.reidj.hikari.command
 
 import org.bukkit.Bukkit
 import org.bukkit.craftbukkit.v1_6_R3.CraftServer

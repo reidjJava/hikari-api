@@ -1,4 +1,4 @@
-package me.reidj.pluginhelper.scheduler
+package me.reidj.hikari.scheduler
 
 import org.bukkit.Bukkit
 
