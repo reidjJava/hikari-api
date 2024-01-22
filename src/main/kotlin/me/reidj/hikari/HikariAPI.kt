@@ -1,12 +1,15 @@
 package me.reidj.hikari
 
 import me.reidj.hikari.formatting.InfoLevel
+import net.minecraft.server.v1_6_R3.NBTTagCompound
 import noppes.npcs.EntityNPCInterface
 import org.bukkit.Bukkit
 import org.bukkit.craftbukkit.v1_6_R3.entity.CraftLivingEntity
+import org.bukkit.craftbukkit.v1_6_R3.inventory.CraftItemStack
 import org.bukkit.entity.Entity
 import org.bukkit.entity.LivingEntity
 import org.bukkit.event.Listener
+import org.bukkit.inventory.ItemStack
 import org.bukkit.plugin.Plugin
 import org.bukkit.plugin.java.JavaPlugin
 
@@ -50,6 +53,14 @@ class HikariAPI : JavaPlugin() {
 
         @JvmStatic
         fun configDouble(path: String) = plugin.config.getDouble(path)
+
+        @JvmStatic
+        fun ItemStack.nbt(key: String, value: String): ItemStack =
+            CraftItemStack.asCraftMirror(CraftItemStack.asNMSCopy(this).apply {
+                if (tag == null) tag = NBTTagCompound()
+                tag.setString(key, value)
+                setTag(tag)
+            })
     }
 
     override fun onEnable() {
