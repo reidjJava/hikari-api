@@ -17,7 +17,7 @@ data class Item(
 
     fun create() = ItemStack(id , amount).apply {
         data.data = itemData
-        addEnchantments(itemEnchantments)
+        addUnsafeEnchantments(itemEnchantments)
         itemMeta = itemMeta.apply {
             displayName = name
             lore = itemLore
